@@ -1,8 +1,8 @@
 # One Line to Your Boss You'd Never Send
 
-![make.fun](https://img.shields.io/badge/make.fun-bounty-7c3aed)
-![Node](https://img.shields.io/badge/Node-stdlib%20only-339933)
-![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[![make.fun](https://make.fun/badge/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70.svg)](https://make.fun/bounty/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70)
+[![rank](https://make.fun/badge/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70/Richat1801/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70-entry/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70)
+[![reward](https://make.fun/badge/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70/Richat1801/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70-entry/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70)
 
 Entry for the make.fun bounty **"One Line to Your Boss You'd Never Send"**
 ($2, deadline 2026-12-14T12:10:00Z): one line, at most 200 characters, that
